@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logeshwaran — Full Stack Developer</title>
+<meta name="description" content="Logeshwaran — React.js & Node.js Full Stack Developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SVG filter that gives the photo an illustrated / posterized "toon" look -->
+<svg width="0" height="0" style="position:absolute">
+  <filter id="toonify" color-interpolation-filters="sRGB">
+    <!-- flatten to luminance -->
+    <feColorMatrix type="matrix"
+      values="0.33 0.33 0.33 0 0
+              0.33 0.33 0.33 0 0
+              0.33 0.33 0.33 0 0
+              0 0 0 1 0" result="gray"/>
+    <!-- band the tones for a graphic / illustrated feel -->
+    <feComponentTransfer in="gray" result="posterized">
+      <feFuncR type="discrete" tableValues="0 0.16 0.32 0.48 0.64 0.8 0.92 1"/>
+      <feFuncG type="discrete" tableValues="0 0.16 0.32 0.48 0.64 0.8 0.92 1"/>
+      <feFuncB type="discrete" tableValues="0 0.16 0.32 0.48 0.64 0.8 0.92 1"/>
+    </feComponentTransfer>
+    <!-- map shadows/highlights to the site's duotone palette -->
+    <feComponentTransfer in="posterized">
+      <feFuncR type="table" tableValues="0.055 0.941"/>
+      <feFuncG type="table" tableValues="0.063 0.651"/>
+      <feFuncB type="table" tableValues="0.086 0.298"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
+
+<div id="progress"></div>
+<div class="grid-bg"></div>
+
+<nav>
+  <span class="nav-name">LOGESH<span style="color:var(--accent-cyan)">.</span>DEV</span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ============================================================ HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="dot"></span> AVAILABLE FOR NEW PROJECTS — CHENNAI, TN</div>
+      <h1>
+        <span class="line"><span style="animation-delay:.05s">Hi, I'm Logeshwaran.</span></span>
+        <span class="line"><span class="accent-text" style="animation-delay:.2s">I build fast,</span></span>
+        <span class="line"><span style="animation-delay:.35s">full‑stack products.</span></span>
+      </h1>
+      <p class="lede">Full Stack Developer with 3+ years shipping production React.js, Next.js &amp; Node.js applications — from e‑commerce storefronts to CRM, ERP, billing and healthcare platforms.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn primary">View Projects ↓</a>
+        <a href="#contact" class="btn ghost">Get In Touch</a>
+      </div>
+      <div class="stack-row">
+        <span class="chip">React.js</span>
+        <span class="chip">Next.js</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">Redux Toolkit</span>
+        <span class="chip">MongoDB</span>
+        <span class="chip">MySQL</span>
+        <span class="chip">AWS</span>
+        <span class="chip">Tailwind CSS</span>
+      </div>
+    </div>
+
+    <div class="portrait-stage" id="portraitStage">
+      <div class="portrait-frame" id="portraitFrame">
+        <div class="edge-a"></div>
+        <div class="edge-b"></div>
+        <div class="portrait-clip">
+          <img src="assets/photo.jpg" alt="Stylized portrait of Logeshwaran">
+          <div class="scan-line"></div>
+        </div>
+        <div class="portrait-tag">LOGESHWARAN.EXE</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>SCROLL</span><div class="stick"></div></div>
+</header>
+
+<!-- ============================================================ ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="idx">01 · Profile</span>
+      <h2>Building reliable software, end to end.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm a full‑stack developer based in <strong>Chennai, Tamil Nadu</strong>, focused on <strong>JavaScript, React.js and Node.js</strong>. Over the past three years I've designed, built and shipped high‑quality web applications across e‑commerce, CRM, ERP, billing and healthcare domains.</p>
+        <p>I care about writing efficient, reusable frontend and backend code, integrating RESTful APIs cleanly, and working closely with designers and stakeholders to land a polished final product — not just a working one.</p>
+        <p>Currently building production e‑commerce platforms end‑to‑end — UI through server infrastructure — at <strong>Fourth Dimension Media Solution</strong>.</p>
+      </div>
+      <div class="reveal">
+        <div class="stat-list">
+          <div class="stat"><span class="num">3+</span><span class="label">YEARS OF PROFESSIONAL EXPERIENCE</span></div>
+          <div class="stat"><span class="num">6+</span><span class="label">FULL‑STACK MERN APPLICATIONS SHIPPED</span></div>
+          <div class="stat"><span class="num">30%</span><span class="label">DEV TIME SAVED VIA REUSABLE COMPONENT LIBRARIES</span></div>
+          <div class="stat"><span class="num">2</span><span class="label">COMPANIES — PINNACLE SYSTEMS &amp; FOURTH DIMENSION</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="idx">02 · Stack</span>
+      <h2>Technical skills</h2>
+      <p>The tools I reach for most, grouped by where they sit in the stack.</p>
+    </div>
+    <div class="skills-grid reveal-stagger">
+      <div class="skill-cell">
+        <span class="cat">FRONTEND</span>
+        <span class="items">React.js, Next.js, JavaScript (ES6+), Redux Toolkit, RTK Query, HTML5 / CSS3, Tailwind CSS, Bootstrap, React Native</span>
+      </div>
+      <div class="skill-cell">
+        <span class="cat">BACKEND</span>
+        <span class="items">Node.js, Express.js, RESTful APIs, Python</span>
+      </div>
+      <div class="skill-cell">
+        <span class="cat">DATABASES</span>
+        <span class="items">MySQL, MongoDB, Prisma ORM</span>
+      </div>
+      <div class="skill-cell">
+        <span class="cat">CLOUD &amp; DEPLOY</span>
+        <span class="items">AWS (EC2, S3, Lambda), Firebase, Hostinger, GoDaddy, Cloudways</span>
+      </div>
+      <div class="skill-cell">
+        <span class="cat">TOOLS</span>
+        <span class="items">Git, VS Code, CI/CD Pipelines</span>
+      </div>
+      <div class="skill-cell">
+        <span class="cat">DESIGN</span>
+        <span class="items">Responsive Design, Core Web Vitals, SEO Metadata</span>
+      </div>
+      <div class="skill-cell">
+        <span class="cat">DOMAINS</span>
+        <span class="items">E‑commerce, CRM, ERP, Billing, Healthcare</span>
+      </div>
+      <div class="skill-cell">
+        <span class="cat">PRACTICES</span>
+        <span class="items">Role‑Based Access Control, JWT Auth, Zero‑Downtime Releases</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="idx">03 · Career</span>
+      <h2>Professional experience</h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <h3 class="role">Full Stack Developer</h3>
+        <span class="meta">Fourth Dimension Media Solution Pvt. Ltd. — Chennai, TN · Oct 2025 – Present</span>
+        <ul>
+          <li>Developed and deployed production‑grade e‑commerce platforms for multiple clients using React.js, Next.js and Node.js — end‑to‑end, from UI to server infrastructure.</li>
+          <li>Built Waggndine, a full‑featured e‑commerce platform with catalogue, cart, checkout, order tracking and an admin dashboard, integrating cloud storage for media.</li>
+          <li>Delivered Aroma Food Products, a Next.js + WordPress (WPGraphQL headless CMS) store with category browsing, cart and payment gateway integration.</li>
+          <li>Configured CI/CD pipelines and managed cloud deployments for live production applications.</li>
+          <li>Optimised Core Web Vitals, SEO metadata and mobile responsiveness across all projects.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <h3 class="role">Junior Software Developer</h3>
+        <span class="meta">Pinnacle Systems — Tiruppur, TN · Jun 2023 – Oct 2025</span>
+        <ul>
+          <li>Developed 6+ responsive full‑stack MERN applications across CRM, ERP, healthcare and billing domains.</li>
+          <li>Integrated RESTful APIs and managed global state with Redux Toolkit and RTK Query for complex data flows.</li>
+          <li>Designed reusable React.js and Tailwind CSS component libraries, cutting development time by 30%.</li>
+          <li>Built secure Node.js backend APIs with Prisma ORM for MySQL and MongoDB, implementing role‑based access control.</li>
+          <li>Deployed and maintained live applications on Hostinger and GoDaddy with zero‑downtime release strategies.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="idx">04 · Work</span>
+      <h2>Project highlights</h2>
+      <p>A selection of platforms I've designed, built and shipped.</p>
+    </div>
+    <div class="proj-grid reveal-stagger">
+      <div class="proj-card">
+        <span class="n">01</span>
+        <h3>Aroma Food Products</h3>
+        <span class="org">Fourth Dimension · Headless E‑Commerce</span>
+        <p>Next.js 16 frontend with WordPress WPGraphQL as headless CMS. SSR/SSG for SEO‑optimised product pages, Apollo Client for GraphQL fetching, Redis caching, deployed on Cloudways with PM2 + Nginx.</p>
+      </div>
+      <div class="proj-card">
+        <span class="n">02</span>
+        <h3>Waggndine</h3>
+        <span class="org">Fourth Dimension · E‑Commerce Platform</span>
+        <p>Complete e‑commerce solution — product listing, cart, checkout, order tracking, admin dashboard. CDN‑backed cloud media storage, lazy loading and image compression for Core Web Vitals.</p>
+      </div>
+      <div class="proj-card">
+        <span class="n">03</span>
+        <h3>Visions Groups CRM</h3>
+        <span class="org">Pinnacle Systems · CRM Software</span>
+        <p>Dashboards, lead tracking and pipeline management with JWT authentication. Automated email campaigns with scheduling and open‑rate analytics, role‑based access for sales/manager/admin.</p>
+      </div>
+      <div class="proj-card">
+        <span class="n">04</span>
+        <h3>ARM GST Billing</h3>
+        <span class="org">Pinnacle Systems · Billing Software</span>
+        <p>GST‑compliant invoicing with CGST/SGST/IGST calculation and HSN codes. Payment tracking, outstanding ledger and automated monthly PDF financial reports on MySQL + Prisma.</p>
+      </div>
+      <div class="proj-card">
+        <span class="n">05</span>
+        <h3>KG Hospital System</h3>
+        <span class="org">Pinnacle Systems · Patient &amp; Medicine Management</span>
+        <p>Patient records, appointment scheduling, billing and discharge management. Medicine stock tracking with low‑stock alerts and role‑based access for doctors, nurses and pharmacists.</p>
+      </div>
+      <div class="proj-card">
+        <span class="n">06</span>
+        <h3>Sangeetha Textile ERP</h3>
+        <span class="org">Pinnacle Systems · ERP Solution</span>
+        <p>Yarn, fabric and accessory inventory with real‑time stock updates. Production workflow from raw material to finished goods, plus supplier and delivery tracking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="idx">05 · Background</span>
+      <h2>Education &amp; certification</h2>
+    </div>
+    <div class="edu-list reveal">
+      <div class="edu-item">
+        <span class="yr">GUVI – IIT Madras</span>
+        <div><h4>Certificate, Full Stack Developer</h4><span>Structured program covering the MERN stack end to end.</span></div>
+      </div>
+      <div class="edu-item">
+        <span class="yr">Alagappa University</span>
+        <div><h4>B.Sc. Computer Science</h4><span>Distance Education · 2 Years</span></div>
+      </div>
+      <div class="edu-item">
+        <span class="yr">2012 – 2015</span>
+        <div><h4>Diploma, Mechanical Engineering (DME)</h4><span>Rudhraveni Muthuswamy Polytechnic College</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-panel reveal">
+      <span class="idx" style="display:block;justify-content:center;">06 · Contact</span>
+      <h2>Let's build something together.</h2>
+      <p>Open to full‑stack roles and freelance projects. Reach out — I usually reply within a day.</p>
+      <div class="contact-links">
+        <a class="btn primary" href="mailto:logeshsaran55@gmail.com">Email Me</a>
+        <a class="btn ghost" href="tel:+917603800787">+91 76038 00787</a>
+        <a class="btn ghost" href="https://github.com/logeshsa72" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://linkedin.com/in/logeshwaran-fsdaiml" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Logeshwaran · Chennai, Tamil Nadu · Built with HTML, CSS &amp; JS</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
